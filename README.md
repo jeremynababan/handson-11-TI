@@ -2,7 +2,7 @@
 
 **NIM:** 2481040
 
-**Kelas: TI**
+**Kelas: Teknik Informatika**
 
 **Mata Kuliah:** Pemrograman Berorientasi Objek
 
